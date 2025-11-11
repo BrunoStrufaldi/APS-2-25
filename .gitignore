@@ -1,0 +1,18 @@
+# Ignora o ambiente virtual do Python
+venv/
+
+# Ignora os modelos de IA treinados
+*.h5
+
+# Ignora caches do Python
+__pycache__/
+*.pyc
+
+# Ignora configurações do VSCode
+.vscode/
+
+# Se você não quiser enviar seu banco de dados 
+.db
+
+# Se você não quiser enviar suas imagens 
+images/
