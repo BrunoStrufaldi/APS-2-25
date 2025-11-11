@@ -1,0 +1,18 @@
+{
+  "lower_hsv": [
+    0,
+    52,
+    118
+  ],
+  "upper_hsv": [
+    179,
+    255,
+    255
+  ],
+  "kernel_open": 3,
+  "kernel_close": 7,
+  "min_area": 10000,
+  "use_exg": true,
+  "exg_thresh": 0.6,
+  "combine_mode": "and"
+}
